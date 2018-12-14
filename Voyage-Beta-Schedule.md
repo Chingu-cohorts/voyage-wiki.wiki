@@ -6,7 +6,7 @@ The Chingu-X Team, the individuals volunteering to build a better platform, appr
 
 ## Schedule
 
-This voyage is eight weeks long and is subdivided into eight sprints, each of which are one-week long (except during onboarding where it is slightly different). 
+This voyage is eleven weeks long and is subdivided into nine sprints, each of which is one-week long. 
 
 | Sprint # | Start Date* |  End Date* | Sprint Goal                              |
 |:--------:|:----------:|:----------:|:-----------------------------------------|
