@@ -14,6 +14,7 @@
 [Voyage Roadmap][voyage-roadmap] <br>
 [..Tier 1 Schedule][voyage-tier1]<br>
 [..Tier 2 & 3 Schedule][voyage-tier23]<br>
+[Voyage Beta Schedule][Voyage-Beta-Schedule] <br>
 [Voyage Support][voyage-support]<br>
 [What Team Am I On?][voyage-teams]
 </details>
