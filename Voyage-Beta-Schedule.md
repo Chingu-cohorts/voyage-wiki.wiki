@@ -21,7 +21,7 @@ This voyage is eleven weeks long and is subdivided into nine sprints, each of wh
 |    7     | 01/07/2018 | 01/13/2018 | *_Development_* - Work on your project       |
 |    8     | 01/14/2018 | 01/20/2018 | *_Development_* - Work on your project    | 
 |    9     | 01/21/2018 | 01/27/2018 | *_Closure_* - Complete and submit your project. Celebrate success with your team!       | 
-|    -     | 01/28/2018 | 01/28/2018 | *_Showcase_* - Team Project Showcase article will be published in the Chingu Publication on Medium.com |
+|    -     | TBD | - | *_Showcase_* - Team Project Showcase article will be published in the Chingu Publication on Medium.com |
 
 *Dates are formatted as `mm/dd/yyyy`
 
