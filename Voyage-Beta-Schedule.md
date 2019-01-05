@@ -18,9 +18,9 @@ This voyage is eleven weeks long and is subdivided into nine sprints, each of wh
 |    4     | 12/17/2018 | 12/23/2018 | *_Development_* - Work on your project       |
 |    5     | 12/24/2018 | 12/30/2018 | *_Development_* - Work on your project, but many teams take this week off for the Holidays |
 |    6     | 12/31/2018 | 01/06/2019 | *_Development_* - Work on your project       |
-|    7     | 01/07/2018 | 01/13/2018 | *_Development_* - Work on your project       |
-|    8     | 01/14/2018 | 01/20/2018 | *_Development_* - Work on your project    | 
-|    9     | 01/21/2018 | 01/27/2018 | *_Closure_* - Complete and submit your project. Celebrate success with your team!       | 
+|    7     | 01/07/2019 | 01/13/2019 | *_Development_* - Work on your project       |
+|    8     | 01/14/2019 | 01/20/2019 | *_Development_* - Work on your project    | 
+|    9     | 01/21/2019 | 01/27/2019 | *_Closure_* - Complete and submit your project. Celebrate success with your team!       | 
 |    -     | TBD | - | *_Showcase_* - Team Project Showcase article will be published in the Chingu Publication on Medium.com |
 
 *Dates are formatted as `mm/dd/yyyy`
